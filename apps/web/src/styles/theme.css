@@ -1,0 +1,156 @@
+/* ygg-ncaaf's ygg-ui theme: Saturday in the fall. Parchment, brick-brown ink and one burnt-orange
+   accent, like a game program; Graduate (varsity block letters) for headlines, Source Sans 3 text,
+   Source Code Pro numbers. Nearly square corners. Light is the default; dark is a night game,
+   leaf-orange on dark oak. This file only overrides --ygg-* tokens; every colour on the site comes
+   from here. Loaded after @mozabes/ygg-ui/styles. */
+
+:root {
+  --ygg-link-color: currentColor;
+  --ygg-link-hover-color: var(--ygg-text-accent);
+  --ygg-navbar-background: none;
+  --ygg-navbar-padding: 32px 0 14px;
+  --ygg-navbar-gap: 8px 32px;
+  --ygg-navbar-stack-space: 16px;
+  --ygg-navbar-divider: 4px solid var(--ygg-text-accent);
+  --ygg-navbar-border: 2px solid var(--ygg-color-blue-500);
+  --ygg-navbar-link-color: var(--ygg-text-strong);
+  --ygg-navbar-link-hover-color: var(--ygg-text-strong);
+  --ygg-navbar-active-color: var(--ygg-text-accent);
+  --ygg-navbar-active-decoration: none;
+  --ygg-site-footer-border: 4px solid var(--ygg-text-accent);
+  --ygg-site-footer-padding-block: 20px 0;
+  --ygg-site-footer-fine-color: var(--ygg-text-strong);
+  --ygg-site-footer-fine-size: 13px;
+  --ygg-font-sans: 'Source Sans 3', system-ui, sans-serif;
+  --ygg-font-mono: 'Source Code Pro', ui-monospace, monospace;
+  --ygg-font-display: 'Graduate', 'Rockwell', serif;
+
+  --ygg-border-radius-small: 2px;
+  --ygg-border-radius-medium: 3px;
+  --ygg-border-radius-large: 4px;
+  --ygg-input-border-radius-small: 2px;
+  --ygg-input-border-radius-medium: 3px;
+  --ygg-input-border-radius-large: 3px;
+  --ygg-button-border-radius: 3px;
+  --ygg-card-border-radius: 0;
+  --ygg-card-shadow: none;
+  --ygg-button-font-weight: var(--ygg-font-weight-semibold);
+  --ygg-container-max: 77.5rem;
+  --ygg-row-padding: 1.125rem 0.75rem;
+
+  --ygg-heading-font-weight: 400;
+  --ygg-heading-text-transform: uppercase;
+  --ygg-heading-letter-spacing: 0.02em;
+  --ygg-section-divider-heavy: 6px double var(--ygg-text-strong);
+  --ygg-section-divider: 2px solid var(--ygg-color-blue-500);
+  --ygg-section-divider-space: 28px;
+  --ygg-section-space: 0; /* pages are Stacks; their gap spaces the sections */
+  --ygg-table-header-text-transform: uppercase;
+  --ygg-table-header-letter-spacing: 0.08em;
+}
+
+/* Parchment and brick: the default, also when no theme class is set. */
+:root,
+:root.ygg-theme-light {
+  color-scheme: light;
+  --ygg-body-background-color: #f7f2e8;
+  --ygg-body-color: #2b1a12;
+  --ygg-text-strong: #2b1a12;
+  --ygg-text-muted: #6b5546;
+  --ygg-text-faint: #85705f;
+  --ygg-text-accent: #b8481a;
+  --ygg-surface-base-color: #f7f2e8;
+  --ygg-surface-raised-color: #efe7d8;
+  --ygg-surface-raised-color-hover: #e7dcc8;
+  --ygg-surface-border-soft-color: #e3d8c4;
+  --ygg-panel-background-color: #f7f2e8;
+  --ygg-panel-border-color: #cdbda3;
+  --ygg-card-border-color: #cdbda3;
+  --ygg-input-border-color: #cdbda3;
+  --ygg-color-blue-500: #b59c7c;
+  --ygg-color-primary-50: color-mix(in oklch, #b8481a 8%, white);
+  --ygg-color-primary-100: color-mix(in oklch, #b8481a 16%, white);
+  --ygg-color-primary-200: color-mix(in oklch, #b8481a 32%, white);
+  --ygg-color-primary-300: color-mix(in oklch, #b8481a 52%, white);
+  --ygg-color-primary-400: color-mix(in oklch, #b8481a 76%, white);
+  --ygg-color-primary-500: #b8481a;
+  --ygg-color-primary-600: color-mix(in oklch, #b8481a 84%, black);
+  --ygg-color-primary-700: color-mix(in oklch, #b8481a 66%, black);
+  --ygg-color-primary-800: color-mix(in oklch, #b8481a 50%, black);
+  --ygg-color-primary-900: color-mix(in oklch, #b8481a 34%, black);
+  --ygg-color-primary-950: color-mix(in oklch, #b8481a 22%, black);
+  --ygg-fill-primary: #b8481a;
+  --ygg-fill-primary-hover: color-mix(in oklch, #b8481a 86%, black);
+  --ygg-fill-primary-active: color-mix(in oklch, #b8481a 72%, black);
+  --ygg-fill-primary-label: #ffffff;
+}
+
+/* Night game: chosen, or the device prefers it while the theme is "match device". */
+:root.ygg-theme-dark {
+  color-scheme: dark;
+  --ygg-body-background-color: #1a1310;
+  --ygg-body-color: #f4ece0;
+  --ygg-text-strong: #f4ece0;
+  --ygg-text-muted: #c9b8a5;
+  --ygg-text-faint: #a8957f;
+  --ygg-text-accent: #f2914f;
+  --ygg-surface-base-color: #1a1310;
+  --ygg-surface-raised-color: #251c17;
+  --ygg-surface-raised-color-hover: #2e231d;
+  --ygg-surface-border-soft-color: #33271f;
+  --ygg-panel-background-color: #1a1310;
+  --ygg-panel-border-color: #4d3c30;
+  --ygg-card-border-color: #4d3c30;
+  --ygg-input-border-color: #4d3c30;
+  --ygg-color-blue-500: #7a6350;
+  --ygg-color-primary-50: color-mix(in oklch, #f2914f 8%, white);
+  --ygg-color-primary-100: color-mix(in oklch, #f2914f 16%, white);
+  --ygg-color-primary-200: color-mix(in oklch, #f2914f 32%, white);
+  --ygg-color-primary-300: color-mix(in oklch, #f2914f 52%, white);
+  --ygg-color-primary-400: color-mix(in oklch, #f2914f 76%, white);
+  --ygg-color-primary-500: #f2914f;
+  --ygg-color-primary-600: color-mix(in oklch, #f2914f 84%, black);
+  --ygg-color-primary-700: color-mix(in oklch, #f2914f 66%, black);
+  --ygg-color-primary-800: color-mix(in oklch, #f2914f 50%, black);
+  --ygg-color-primary-900: color-mix(in oklch, #f2914f 34%, black);
+  --ygg-color-primary-950: color-mix(in oklch, #f2914f 22%, black);
+  --ygg-fill-primary: #f2914f;
+  --ygg-fill-primary-hover: color-mix(in oklch, #f2914f 86%, #1a1310);
+  --ygg-fill-primary-active: color-mix(in oklch, #f2914f 72%, #1a1310);
+  --ygg-fill-primary-label: #1a1310;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([class*='ygg-theme-'])) {
+  color-scheme: dark;
+  --ygg-body-background-color: #1a1310;
+  --ygg-body-color: #f4ece0;
+  --ygg-text-strong: #f4ece0;
+  --ygg-text-muted: #c9b8a5;
+  --ygg-text-faint: #a8957f;
+  --ygg-text-accent: #f2914f;
+  --ygg-surface-base-color: #1a1310;
+  --ygg-surface-raised-color: #251c17;
+  --ygg-surface-raised-color-hover: #2e231d;
+  --ygg-surface-border-soft-color: #33271f;
+  --ygg-panel-background-color: #1a1310;
+  --ygg-panel-border-color: #4d3c30;
+  --ygg-card-border-color: #4d3c30;
+  --ygg-input-border-color: #4d3c30;
+  --ygg-color-blue-500: #7a6350;
+  --ygg-color-primary-50: color-mix(in oklch, #f2914f 8%, white);
+  --ygg-color-primary-100: color-mix(in oklch, #f2914f 16%, white);
+  --ygg-color-primary-200: color-mix(in oklch, #f2914f 32%, white);
+  --ygg-color-primary-300: color-mix(in oklch, #f2914f 52%, white);
+  --ygg-color-primary-400: color-mix(in oklch, #f2914f 76%, white);
+  --ygg-color-primary-500: #f2914f;
+  --ygg-color-primary-600: color-mix(in oklch, #f2914f 84%, black);
+  --ygg-color-primary-700: color-mix(in oklch, #f2914f 66%, black);
+  --ygg-color-primary-800: color-mix(in oklch, #f2914f 50%, black);
+  --ygg-color-primary-900: color-mix(in oklch, #f2914f 34%, black);
+  --ygg-color-primary-950: color-mix(in oklch, #f2914f 22%, black);
+  --ygg-fill-primary: #f2914f;
+  --ygg-fill-primary-hover: color-mix(in oklch, #f2914f 86%, #1a1310);
+  --ygg-fill-primary-active: color-mix(in oklch, #f2914f 72%, #1a1310);
+  --ygg-fill-primary-label: #1a1310;
+  }
+}
