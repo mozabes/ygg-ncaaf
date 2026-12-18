@@ -4,7 +4,7 @@ College football (FBS) by week, and an answer to **"where do I watch ___ Saturda
 and they come first; say what you pay for and every game says how you can watch it. Rankings (the
 Playoff committee, AP, coaches), conference standings, bowls and the Playoff, scores, box scores and
 ESPN's YouTube highlights. Public, no accounts: prefs in `localStorage`. Will live at
-`ncaaf.mikeobrien.io` (server 4005, web dev 5198; see `ygg-platform/ports.md`); not deployed.
+`ygg-ncaaf.mikeobrien.io` (server 4005, web dev 5198; see `ygg-platform/ports.md`); not deployed.
 
 ## Commands
 
