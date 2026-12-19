@@ -25,7 +25,7 @@ export function Rankings() {
   const [id, setId] = useState<string | null>(null);
   const poll = polls.find((p) => p.id === id) ?? polls[0];
   return (
-    <Stack gap="4xLarge">
+    <Stack gap="3xLarge">
       <PageHeader
         title="The Rankings"
         size="5xLarge"
@@ -48,7 +48,7 @@ export function Rankings() {
       {poll && (
         <Stack gap="large">
           <Heading level={2} size="xLarge" tone="muted">{poll.name}</Heading>
-          <Grid minColumnWidth="34rem" gap="4xLarge">
+          <Grid minColumnWidth="34rem" gap="3xLarge">
             {[poll.rows.slice(0, 13), poll.rows.slice(13)].filter((r) => r.length > 0).map((rows, k) => (
               <Stack key={k} as="section" gap="small" aria-label={k === 0 ? 'First to thirteenth' : 'Fourteenth to twenty-fifth'}>
                 <SimpleTable bordered={false} header="rule" verticalAlign="middle" mono>
