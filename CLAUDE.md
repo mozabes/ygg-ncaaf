@@ -55,4 +55,4 @@ First run: `cp .env.example .env`, `npm install`, `npm run backfill`.
 As every sports app (see ygg-nba's CLAUDE.md): the shared app lives in `../ygg-sports`, and only
 what is college football's lives here; ygg-ui for everything; ESPN's public JSON only, polite; a
 first visit with no settings shows real content; generous spacing, buttons never joined; no
-player pages. The About page's `[Draft]` sections are Mike's to write.
+player pages. The About page is shared copy in ygg-sports; only `about.sources` (in `league.tsx`) is this app's.

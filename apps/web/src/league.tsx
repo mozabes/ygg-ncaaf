@@ -99,9 +99,6 @@ export const league: UiLeague<Game, Standing, ServiceId> = {
     note: 'Twelve teams; the top four have a bye. Seeds shown are the committee’s ranking, which differs only when a conference champion from outside the top twelve gets in.',
   },
   about: {
-    why: 'The short version: I wanted one place that answers “when is the game, and where can I watch it?”',
-    rant: 'The rant: a dozen networks, conference channels you get only on some providers, ESPN+ and SEC Network+ streams, Peacock exclusives, and kickoff times picked six days out.',
-    does: 'Follow your teams, say what you pay for, and every game tells you how you can watch it.',
     sources:
       'Schedules, scores, standings, rankings and box scores come from ESPN’s public data; highlights are ESPN’s videos on YouTube. TV listings are whatever the schedule says, run through hand-written rules about who can see what. Nothing here is official.',
   },
