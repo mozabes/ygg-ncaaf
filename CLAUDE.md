@@ -46,8 +46,10 @@ First run: `cp .env.example .env`, `npm install`, `npm run backfill`.
   seen in the channel's feed (only shorts in December): check it against real uploads in August.
 - **The Playoff** (`/playoff`): the shared twelve-team bracket from games whose note says
   "College Football Playoff"; seeds are the committee ranking at kickoff (`seedFromGame`).
-- **Look:** Saturday in the fall. Parchment, brick-brown ink, burnt-orange accent; Graduate /
-  Source Sans 3 / Source Code Pro; nearly square corners; light by default, dark is a night game.
+- **Look:** Saturday in the fall: parchment, brick-brown ink, burnt-orange accent; light by default, dark is
+  a night game. Fonts (Barlow Condensed / Barlow / JetBrains Mono), rounded
+  cards, spacing and layout are the NFL's look, shared from ygg-sports (`ui/content.css`); `styles/theme.css`
+  is colours only.
 - Logos: `apps/web/public/logos/<ABBR>.webp` + `-dark.webp`, 192px, from ESPN's NCAA logo CDN.
 
 ## Rules

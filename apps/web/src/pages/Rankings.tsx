@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { EmptyState, Grid, Heading, Link, PageHeader, SimpleTable, Stack, Text, Toggle } from '@mozabes/ygg-ui';
+import { Card, EmptyState, Grid, Heading, Link, PageHeader, SimpleTable, Stack, Text, Toggle } from '@mozabes/ygg-ui';
 import { Logo, MineDot, useLeagueData, useNames } from '@mozabes/ygg-sports/ui';
 import type { Poll } from '@ygg-ncaaf/shared';
 import { usePrefs } from '../lib/prefs';
@@ -28,8 +28,8 @@ export function Rankings() {
     <Stack gap="3xLarge">
       <PageHeader
         title="The Rankings"
-        size="5xLarge"
-        subtitle={poll ? <Text as="span" size="small" mono tone="muted">{poll.name} · {poll.week}</Text> : undefined}
+        size="4xLarge"
+        subtitle={poll ? `${poll.name} · ${poll.week}` : undefined}
         actions={
           polls.length > 1 ? (
             <Stack direction="row" gap="small" wrap role="group" aria-label="Poll">
@@ -47,10 +47,10 @@ export function Rankings() {
       {data && polls.length === 0 && <EmptyState title="No rankings yet" description="The first polls come out in August." />}
       {poll && (
         <Stack gap="large">
-          <Heading level={2} size="xLarge" tone="muted">{poll.name}</Heading>
-          <Grid minColumnWidth="34rem" gap="3xLarge">
+          <Heading level={2} size="xLarge">{poll.name}</Heading>
+          <Grid minColumnWidth="30rem" gap="large">
             {[poll.rows.slice(0, 13), poll.rows.slice(13)].filter((r) => r.length > 0).map((rows, k) => (
-              <Stack key={k} as="section" gap="small" aria-label={k === 0 ? 'First to thirteenth' : 'Fourteenth to twenty-fifth'}>
+              <Card key={k} role="group" className="standings-card" aria-label={k === 0 ? 'First to thirteenth' : 'Fourteenth to twenty-fifth'}>
                 <SimpleTable bordered={false} header="rule" verticalAlign="middle" mono>
                   <thead>
                     <tr>
@@ -81,7 +81,7 @@ export function Rankings() {
                     ))}
                   </tbody>
                 </SimpleTable>
-              </Stack>
+              </Card>
             ))}
           </Grid>
         </Stack>
