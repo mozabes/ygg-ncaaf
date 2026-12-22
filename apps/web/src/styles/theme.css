@@ -1,4 +1,27 @@
-/* ygg-ncaaf's colours, as ygg-ui tokens. Fonts, shapes and spacing are ygg-sports' (ui/content.css). */
+/* ygg-ncaaf's look, as ygg-ui tokens. The game program: Graduate's varsity block letters, Source Sans and Code, nearly square corners, a letter-jacket double stripe.
+   The layout is ygg-sports' (ui/content.css). */
+
+:root {
+  --ygg-font-sans: 'Source Sans 3', system-ui, sans-serif;
+  --ygg-font-mono: 'Source Code Pro', ui-monospace, monospace;
+  --ygg-font-display: 'Graduate', 'Rockwell', serif;
+  --ygg-heading-font-weight: 400;
+  --ygg-heading-letter-spacing: 0.02em;
+
+  --ygg-border-radius-small: 2px;
+  --ygg-border-radius-medium: 3px;
+  --ygg-border-radius-large: 4px;
+  --ygg-border-radius-pill: 3px;
+  --ygg-input-border-radius-small: 2px;
+  --ygg-input-border-radius-medium: 3px;
+  --ygg-input-border-radius-large: 3px;
+  --ygg-button-border-radius: 3px;
+  --ygg-card-border-radius: 3px;
+
+  --ys-card-top: 6px double var(--ygg-text-accent);
+  --ygg-navbar-border: 6px double var(--ygg-text-accent);
+  --ygg-site-footer-border: 6px double var(--ygg-text-accent);
+}
 
 /* Parchment and brick: the default, also when no theme class is set. */
 :root,

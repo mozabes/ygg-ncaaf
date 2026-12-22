@@ -1,10 +1,8 @@
-import '@fontsource/barlow-condensed/600.css';
-import '@fontsource/barlow-condensed/700.css';
-import '@fontsource/barlow/400.css';
-import '@fontsource/barlow/500.css';
-import '@fontsource/barlow/600.css';
-import '@fontsource/jetbrains-mono/400.css';
-import '@fontsource/jetbrains-mono/600.css';
+import '@fontsource/graduate/400';
+import '@fontsource/source-sans-3/400';
+import '@fontsource/source-sans-3/600';
+import '@fontsource/source-code-pro/400';
+import '@fontsource/source-code-pro/600';
 import '@mozabes/ygg-ui/styles';
 import '@mozabes/ygg-sports/ui/layout.css';
 import '@mozabes/ygg-sports/ui/content.css';
