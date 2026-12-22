@@ -54,7 +54,12 @@ export function Rankings() {
                 <SimpleTable bordered={false} header="rule" verticalAlign="middle" mono>
                   <thead>
                     <tr>
-                      <th aria-label="Team" />
+                      <th>
+                        <Stack direction="row" align="center" gap="small" as="span">
+                          <span className="seed">#</span>
+                          Team
+                        </Stack>
+                      </th>
                       <th data-align="end">Record</th>
                       {poll.id !== 'cfp' && <th data-align="end">Points</th>}
                       <th data-align="end">Last</th>
